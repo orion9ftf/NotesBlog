@@ -1,0 +1,31 @@
+{% extends "index.html" %}
+{% block titulo %}Notas de Usuarios{% endblock %}
+{% block contenido %}
+<div class="container py-4">
+  <h1 class="mb-4">Notas de Usuarios</h1>
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    {% for user in users %}
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">{{ user.name }} {{ user.last_name }}</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Edad: {{ user.age }}</h6>
+
+            {% if user.notes.all %}
+              <ul class="mt-3">
+                {% for note in user.notes.all %}
+                  <li>{{ note.description }}</li>
+                {% endfor %}
+              </ul>
+            {% else %}
+              <p class="text-muted mt-3">Sin notas.</p>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    {% empty %}
+      <p>No hay usuarios registrados.</p>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}
