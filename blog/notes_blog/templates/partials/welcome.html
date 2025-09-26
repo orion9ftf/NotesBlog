@@ -1,0 +1,134 @@
+<style>
+        :root {
+            --color-primary: #F5276C;
+            --color-secondary: #1C398E;
+            --color-accent: #3C6301;
+        }
+        
+        .cards-section {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, rgba(245, 39, 108, 0.05) 0%, rgba(28, 57, 142, 0.05) 100%);
+        }
+        
+        .custom-card {
+            border: none;
+            border-radius: 16px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+        
+        .custom-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card-primary {
+            background: linear-gradient(135deg, var(--color-primary), #ff4081);
+            color: white;
+        }
+        
+        .card-secondary {
+            background: linear-gradient(135deg, var(--color-secondary), #2196f3);
+            color: white;
+        }
+        
+        .card-accent {
+            background: linear-gradient(135deg, var(--color-accent), #4caf50);
+            color: white;
+        }
+        
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+        }
+        
+        .section-title {
+            color: var(--color-secondary);
+            font-weight: 700;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: var(--color-primary);
+            border-radius: 2px;
+        }
+        
+        .card-body {
+            padding: 2rem;
+        }
+        
+        .btn-custom {
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            border-radius: 25px;
+            padding: 0.5rem 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-custom:hover {
+            background: rgba(255, 255, 255, 0.3);
+            border-color: rgba(255, 255, 255, 0.5);
+            color: white;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <!-- cards -->
+<section class="cards-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center">
+                <h2 class="section-title">Nuestros Bloguers están felices!</h2>
+            </div>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card custom-card card-primary h-100">
+                    <div class="card-body text-center">
+                        <i class="bi bi-rocket-takeoff card-icon"></i>
+                        <h5 class="card-title fw-bold">Puedes escribir todas tus ideas, en un mismo lugar</h5>
+                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis unde eos quidem, fugiat reprehenderit non voluptatem sed aut veritatis possimus cupiditate porro dolorem! Tempore quia illo nobis, harum architecto iusto.</p>
+                        <button class="btn btn-custom mt-3">Quiero escribir</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6">
+                <div class="card custom-card card-secondary h-100">
+                    <div class="card-body text-center">
+                        <i class="bi bi-shield-check card-icon"></i>
+                        <h5 class="card-title fw-bold">Lorem ipsum dolor sit amet.</h5>
+                        <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusamus necessitatibus, illo nobis impedit deleniti blanditiis saepe fugiat illum pariatur laudantium totam eligendi expedita sed placeat dolore tenetur error cum reiciendis?
+                          Lorem ipsum dolor sit amet consectetur.
+                        </p>
+                        <button class="btn btn-custom mt-3">Conocer más</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mx-auto">
+                <div class="card custom-card card-accent h-100">
+                    <div class="card-body text-center">
+                        <i class="bi bi-graph-up-arrow card-icon"></i>
+                        <h5 class="card-title fw-bold">Lorem ipsum dolor sit amet consectetur.</h5>
+                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut earum rerum, est illum quam facilis amet sint quisquam pariatur sed fugit eligendi saepe nostrum alias aliquam a eaque! Ullam, officia.</p>
+                        <button class="btn btn-custom mt-3">Empezar ahora</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

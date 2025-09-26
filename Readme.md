@@ -36,3 +36,14 @@ This password is entirely numeric.
 Bypass password validation and create user anyway? [y/N]: y
 Superuser created successfully.
 ```
+
+### MVC | Modelo | Vista | Controlador
+
+Se agrega la sección de `welcome.html` la cual está construida con Bootstrap 5 - HTML - CSS,
+su funcionalidad es solo de visualización.
+
+Para el MVC se emplea la carpeta `partials` la que contendrá los archivos necesarios para mostrar en la vista. 
+
+Al Modelo se le entrega la responsabilidad de la lógica de negocio.
+
+Próximamente -> implementación de login manual -> te encontrarás con la funcionalidad comentada (que fea práctica).

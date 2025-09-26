@@ -1,9 +1,40 @@
-<div class="p-5 mb-4 bg-dark text-white">
+{% load static %}
+<div class="p-5 mb-4 bg-dark text-white bg-image" 
+     style="background-image: url('{% static "img/background.png" %}'); 
+            background-size: cover; 
+            background-position: center;">
   <div class="container-fluid py-5">
     <h1 class="display-5 fw-bold">Bienvenido al Blog de Notas</h1>
     <p class="col-md-8 fs-4">
       Aquí podrás ver usuarios y sus notas.
     </p>
-    <a class="btn btn-primary btn-lg" href="{% url 'comments' %}">Ver comentarios</a>
+        <!-- <a class="btn btn-primary btn-lg" href="">Ver comentarios</a>-->
+
+        <!-- Button trigger modal -->
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+      Ver Comentarios
+    </button>
+
+    <!-- Modal -->
+    <div class="modal fade text-dark" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="exampleModalLabel">Me gustaría ver + comentarios</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p class="col-md-8 fs-4">
+              Si quieres escribir en el blog - debes registrarte
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="button" class="btn btn-primary" href="{% url 'comments' %}">Ir a Comentarios</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End Modal -->
   </div>
 </div>
